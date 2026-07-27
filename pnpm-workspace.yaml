@@ -1,0 +1,15 @@
+ignoredBuiltDependencies:
+  - esbuild
+  - nx
+  - sharp
+
+minimumReleaseAge: 10080
+
+minimumReleaseAgeExclude:
+  - '@elenajs/*'
+
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - esbuild
+  - lmdb
+  - msgpackr-extract

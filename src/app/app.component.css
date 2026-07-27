@@ -1,0 +1,14 @@
+.app {
+  max-inline-size: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+section {
+  margin-block: 2rem;
+}
+
+section h2 {
+  margin-block-end: 0.5rem;
+}

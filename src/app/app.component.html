@@ -1,0 +1,43 @@
+<div class="app">
+  <h1>Elena + Angular</h1>
+  <p>Demonstrating Elena web components in Angular</p>
+
+  <section>
+    <h2>Variants</h2>
+    <elena-stack direction="row">
+      <elena-button variant="default" text="Default"></elena-button>
+      <elena-button variant="primary" text="Primary"></elena-button>
+      <elena-button variant="danger" text="Danger"></elena-button>
+    </elena-stack>
+  </section>
+
+  <section>
+    <h2>Interactive: Counter</h2>
+    <p>Count: {{ count() }}</p>
+    <elena-stack direction="row">
+      <elena-button
+        variant="primary"
+        (click)="count.set(count() + 1)"
+        text="Increment"
+      ></elena-button>
+      <elena-button variant="danger" (click)="count.set(0)" text="Reset"></elena-button>
+    </elena-stack>
+  </section>
+
+  <section>
+    <h2>Dynamic Variant</h2>
+    <elena-stack direction="column">
+      <elena-button
+        [attr.variant]="variant()"
+        (click)="cycleVariant()"
+        [text]="'Click to cycle variant (current: ' + variant() + ')'"
+      ></elena-button>
+      <elena-button
+        [attr.variant]="variant()"
+        (click)="cycleVariant()"
+        [text]="variant()"
+      ></elena-button>
+      <p>Current: {{ variant() }}</p>
+    </elena-stack>
+  </section>
+</div>
